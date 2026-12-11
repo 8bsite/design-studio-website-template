@@ -1,0 +1,18 @@
+/* section:capabilities: from the HTML version's <style data-8b-part="section:capabilities"> block */
+@layer template.sections {
+#capabilities { position: relative; padding: calc(var(--space-2) * 0.6) var(--space-1) var(--space-2); background: var(--color-1); color: var(--color-2); }
+#capabilities .capabilities__head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 20px 40px; margin-bottom: clamp(40px, 7vh, 80px); }
+#capabilities .capabilities__lead { max-width: 27rem; color: var(--color-5); }
+#capabilities .capabilities__deck { display: grid; gap: 20px; }
+#capabilities .service { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; padding: clamp(18px, 2.4vw, 34px); overflow: hidden; box-shadow: var(--shadow-1); }
+#capabilities .service__text { display: flex; flex-direction: column; gap: 16px; }
+#capabilities .service__line { max-width: 30rem; color: var(--color-6); }
+#capabilities .service__tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px; color: var(--color-6); }
+#capabilities .service__media { overflow: hidden; border-radius: var(--radius-3); aspect-ratio: 16 / 10; }
+#capabilities .service__media img { width: 100%; height: 100%; object-fit: cover; }
+#capabilities .service__shade { position: absolute; inset: 0; background: var(--color-1); opacity: 0; pointer-events: none; }
+@media (min-width: 900px) {
+  #capabilities .service { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 3vw, 48px); height: min(62svh, 560px); min-height: 400px; }
+  #capabilities .service__media { aspect-ratio: auto; height: 100%; }
+}
+}

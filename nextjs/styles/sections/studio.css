@@ -1,0 +1,26 @@
+/* section:studio: from the HTML version's <style data-8b-part="section:studio"> block */
+@layer template.sections {
+#studio { position: relative; padding: var(--space-2) var(--space-1); background: var(--color-2); }
+#studio .studio__head { display: grid; gap: 28px; margin-bottom: clamp(48px, 8vh, 96px); }
+#studio .studio__lead { max-width: 42rem; }
+#studio .studio__collage { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+#studio .shot { position: relative; overflow: hidden; border-radius: var(--radius-3); background: var(--color-4); }
+#studio .shot img { width: 100%; height: 100%; object-fit: cover; }
+#studio .shot--wide { grid-column: span 2; aspect-ratio: 3 / 2; }
+#studio .shot--tall { aspect-ratio: 3 / 4; }
+#studio .studio__roles { grid-column: span 2; display: grid; align-content: start; gap: 18px; padding-top: 24px; }
+#studio .studio__roles ul { display: grid; }
+#studio .role { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; padding: 14px 0; border-top: 1px solid color-mix(in srgb, var(--color-1) 16%, transparent); }
+#studio .role__place { color: var(--color-6); }
+@media (min-width: 900px) {
+  #studio .studio__head { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); align-items: end; column-gap: 6vw; }
+  #studio .studio__collage { display: block; aspect-ratio: 1.85; }
+  #studio .shot { position: absolute; }
+  #studio .shot:nth-child(1) { left: 0; top: 0; width: 34%; }
+  #studio .shot:nth-child(2) { left: 37%; top: 5.5%; width: 19%; }
+  #studio .shot:nth-child(3) { left: 8%; top: 47%; width: 20%; }
+  #studio .shot:nth-child(4) { left: 59%; top: 0; width: 41%; }
+  #studio .shot:nth-child(5) { left: 31%; top: 53.3%; width: 36%; }
+  #studio .studio__roles { position: absolute; left: 71%; top: 55%; width: 29%; padding-top: 0; }
+}
+}

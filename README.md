@@ -64,7 +64,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=desig
 Yes. Case studies, long-term clients, services, process, team and journal suit any agency, so it also works as a digital agency template. Rewrite the hero line, the title and meta description, and delete or rewrite the Applied AI card, then update the Five practices lead.
 
 **Does this version need GSAP, Lenis or any other library?**  
-No. The scroll scenes are CSS scroll-driven animations, and a short inline script measures distances and smooths the mouse wheel. The page downloads 31 KB of code gzipped in one file against 76 KB for the GSAP build. Keep the gate script, the data-8b attributes, the heading dots and the --len number on Hello and Let's talk. Type and colour are also [set down as YAML tokens](https://8b.com/templates/design-md/).
+No. The scroll scenes are CSS scroll-driven animations, and a short inline script measures distances and smooths the mouse wheel. The page downloads 31 KB of code gzipped in one file against 76 KB for the GSAP build. Keep the gate script, the data-8b attributes, the heading dots and the --len number on Hello and Let's talk. Type and colour are also set down as YAML tokens in this [DESIGN.md example](https://8b.com/templates/design-md/).
 
 **Do the contact form and the newsletter field send anything?**  
 No, not yet. Both check what was typed and show a thank-you or error message, but nothing leaves the page until you connect a service such as Formspree or Netlify Forms. Without a service, remove the form together with its script and keep the email link.
@@ -77,6 +77,15 @@ Pick this base for a design studio website when the proof is a handful of strong
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, email, phone, form, social) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/design-studio-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

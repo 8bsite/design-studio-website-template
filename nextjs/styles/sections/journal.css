@@ -1,0 +1,19 @@
+/* section:journal: from the HTML version's <style data-8b-part="section:journal"> block */
+@layer template.sections {
+#journal { position: relative; padding: calc(var(--space-2) * 0.6) var(--space-1) var(--space-2); background: var(--color-2); }
+#journal .journal__head { margin-bottom: clamp(40px, 7vh, 88px); }
+#journal .journal__body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; align-items: start; }
+#journal .journal__frame { position: relative; overflow: hidden; border-radius: var(--radius-1); background: var(--color-4); aspect-ratio: 16 / 10; }
+#journal .journal__shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+#journal .journal__shot:first-child { z-index: 1; }
+#journal .journal__list { display: grid; gap: clamp(36px, 8vh, 72px); }
+#journal .story { display: grid; gap: 12px; max-width: 36rem; padding-top: 20px; border-top: 1px solid color-mix(in srgb, var(--color-1) 16%, transparent); }
+#journal .story__meta { color: var(--color-6); }
+#journal .story__meta span { color: var(--color-3); }
+#journal .story__text { color: var(--color-6); }
+@media (min-width: 900px) {
+  #journal .journal__body { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 7vw; }
+  #journal .journal__frame { aspect-ratio: 4 / 5; }
+  #journal .journal__list { gap: clamp(64px, 18vh, 170px); padding-block: 6svh 10svh; }
+}
+}

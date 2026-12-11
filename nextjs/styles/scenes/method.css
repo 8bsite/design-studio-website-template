@@ -1,0 +1,17 @@
+/* scene:method: from the HTML version's <style data-8b-part="scene:method"> block */
+@layer template.scenes {
+[data-8b-live] #method .method__ring { position: sticky; top: 104px; }
+@media (min-width: 900px) { [data-8b-live] #method .method__ring { top: calc(50svh - min(25svh, 21vw)); } }
+[data-8b-live] #method .method__body { timeline-scope: --method-steps; }
+[data-8b-live] #method .method__steps { view-timeline: --method-steps block; }
+[data-8b-live] #method .method__arc, [data-8b-live] #method .method__arm { animation-timeline: --method-steps; animation-range: cover 38vh cover calc(100% - 62vh); animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #method .method__arc { animation-name: method-arc-draw; }
+[data-8b-live] #method .method__arm { animation-name: method-arm-turn; }
+[data-8b-live] #method .step { --method-from: max(0, var(--i) / var(--n) - 0.03); animation-name: method-step-light; animation-timeline: --method-steps; animation-range: cover calc(38vh + var(--method-from) * (100% - 100vh)) cover calc(38vh + (var(--method-from) + 0.07) * (100% - 100vh)); animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #method .method__station { --method-at: calc(var(--i) / var(--n)); animation-name: method-station-swell, method-station-settle; animation-timeline: --method-steps, --method-steps; animation-range: cover calc(38vh + var(--method-at) * (100% - 100vh)) cover calc(38vh + (var(--method-at) + 0.05) * (100% - 100vh)), cover calc(38vh + (var(--method-at) + 0.06) * (100% - 100vh)) cover calc(38vh + (var(--method-at) + 0.14) * (100% - 100vh)); animation-timing-function: linear(0, 0.1444, 0.278, 0.4011, 0.514, 0.6172, 0.711, 0.7958, 0.872, 0.9399, 1, 1.0526, 1.098, 1.1367, 1.169, 1.1953, 1.216, 1.2314, 1.242, 1.2481, 1.25, 1.2482, 1.243, 1.2348, 1.224, 1.2109, 1.196, 1.1796, 1.162, 1.1437, 1.125, 1.1063, 1.088, 1.0704, 1.054, 1.0391, 1.026, 1.0152, 1.007, 1.0018, 1), linear; animation-fill-mode: both, forwards; }
+@keyframes method-arc-draw { 0% { stroke-dashoffset: 1; } 100% { stroke-dashoffset: 0; } }
+@keyframes method-arm-turn { 0% { rotate: 0deg; } 100% { rotate: 360deg; } }
+@keyframes method-step-light { 0% { opacity: 0.2; } 100% { opacity: 1; } }
+@keyframes method-station-swell { 0% { scale: 0.4; } 100% { scale: 1.35; } }
+@keyframes method-station-settle { 0% { scale: 1.35; } 100% { scale: 1; } }
+}

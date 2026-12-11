@@ -1,0 +1,42 @@
+/* scene:capabilities: from the HTML version's <style data-8b-part="scene:capabilities"> block */
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #capabilities .service { position: sticky; top: calc(clamp(80px, 12svh, 108px) + var(--i) * 14px); transform-origin: 50% 0; }
+}
+}
+@layer template.scenes {
+[data-8b-live] #capabilities .capabilities__deck > .service { --i: calc(0 + var(--i) * 1); }
+[data-8b-live] #capabilities { timeline-scope: --capabilities-t1, --capabilities-t2, --capabilities-t3, --capabilities-t4; }
+[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(-n+4) { animation-name: capabilities-li-service-scale; transform: none; }
+[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(-n+4), [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(-n+4) > .service__shade { animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(2) { view-timeline: --capabilities-t1 block; view-timeline-inset: 0; animation-timeline: --capabilities-t2; }
+[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(3) { view-timeline: --capabilities-t2 block; view-timeline-inset: 0; animation-timeline: --capabilities-t3; }
+[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(4) { view-timeline: --capabilities-t3 block; view-timeline-inset: 0; animation-timeline: --capabilities-t4; }
+[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(5) { view-timeline: --capabilities-t4 block; view-timeline-inset: 0; }
+[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(1) { animation-timeline: --capabilities-t1; }
+[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(-n+4) > .service__shade { animation-name: capabilities-span-service-shade-opacity; }
+[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(1) > .service__shade { animation-timeline: --capabilities-t1; }
+[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(2) > .service__shade { animation-timeline: --capabilities-t2; }
+[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(3) > .service__shade { animation-timeline: --capabilities-t3; }
+[data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(4) > .service__shade { animation-timeline: --capabilities-t4; }
+@keyframes capabilities-li-service-scale { 0% { scale: 1; } 100% { scale: 0.9; } }
+@keyframes capabilities-span-service-shade-opacity { 0% { opacity: 0; } 100% { opacity: 0.55; } }
+@media (min-width: 900px) {
+  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(2) { animation-range: cover 0% cover calc(100vh - 124px); }
+  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(3) { animation-range: cover 0% cover calc(100vh - 138px); }
+  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(4) { animation-range: cover 0% cover calc(100vh - 152px); }
+  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(1), [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(1) > .service__shade { animation-range: cover 0% cover calc(100vh - 110px); }
+  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(2) > .service__shade { animation-range: cover 0% cover calc(100vh - 124px); }
+  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(3) > .service__shade { animation-range: cover 0% cover calc(100vh - 138px); }
+  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(4) > .service__shade { animation-range: cover 0% cover calc(100vh - 152px); }
+}
+@media (max-width: 899px) {
+  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(2) { animation-range: cover 0% cover calc(100vh - 125.4px); }
+  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(3) { animation-range: cover 0% cover calc(100vh - 139.4px); }
+  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(4) { animation-range: cover 0% cover calc(100vh - 153.4px); }
+  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(1), [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(1) > .service__shade { animation-range: cover 0% cover calc(100vh - 111.4px); }
+  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(2) > .service__shade { animation-range: cover 0% cover calc(100vh - 125.4px); }
+  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(3) > .service__shade { animation-range: cover 0% cover calc(100vh - 139.4px); }
+  [data-8b-live] #capabilities .capabilities__deck > li:nth-of-type(4) > .service__shade { animation-range: cover 0% cover calc(100vh - 153.4px); }
+}
+}

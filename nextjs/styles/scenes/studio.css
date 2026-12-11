@@ -1,0 +1,9 @@
+/* scene:studio: from the HTML version's <style data-8b-part="scene:studio"> block */
+@layer template.scenes {
+[data-8b-live] #studio .studio__collage { view-timeline: --studio-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #studio .shot { animation-name: studio-shot-deal; animation-timeline: --studio-t1; animation-range: cover calc(18vh + var(--studio-a, 0) * (50% - 23vh)) cover calc(18vh + var(--studio-b, 1) * (50% - 23vh)); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+@media (max-width: 899px) {
+  [data-8b-live] #studio .shot { animation-range: cover calc(18vh + var(--studio-a, 0) * 72vh) cover calc(18vh + var(--studio-b, 1) * 72vh); }
+}
+@keyframes studio-shot-deal { 0% { translate: var(--studio-x, 0px) var(--studio-y, 0px); rotate: var(--studio-tilt, 0deg); scale: 0.66; } 100% { translate: 0px 0px; rotate: 0deg; scale: 1; } }
+}

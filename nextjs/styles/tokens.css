@@ -1,0 +1,22 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #0d0c11;
+  --color-2: #ffffff;
+  --color-3: #6c3cff;
+  --color-4: #efeef4;
+  --color-5: #aaa7b4;
+  --color-6: #5d5a67;
+  --color-7: #1f1d26;
+  --font-1: "Gabarito", "Gabarito Fallback", "Arial Black", Arial, sans-serif;
+  --font-2: "Onest", "Onest Fallback", Arial, sans-serif;
+  --radius-1: 28px;
+  --radius-2: 999px;
+  --radius-3: 14px;
+  --shadow-1: 0 -18px 50px color-mix(in srgb, var(--color-1) 45%, transparent);
+  --shadow-2: 0 2px 0 var(--color-3);
+  --shadow-3: 0 0 0 2px var(--color-1);
+  --space-1: clamp(16px, 3.4vw, 48px);
+  --space-2: clamp(96px, 15vh, 200px);
+}
+}
