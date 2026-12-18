@@ -20,7 +20,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - "Hello" in the hero is sized by its `style="--len:N"` on phones only (wide screens use a fixed size), and "Let's talk" in contact by its own --len; "Bye" in the footer has a fixed size whatever its --len says. Keep Hello and Bye to one short word.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #0d0c11 (near-black bands and text), `--color-2` #ffffff (white bands, text on black), `--color-3` #6c3cff (violet dots, buttons, process ring, contact section), `--color-4` #efeef4 (pale cards for services and the form), `--color-5` #aaa7b4 (muted text on black), `--color-6` #5d5a67 (secondary text on white), `--color-7` #1f1d26 (dark base under photos); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, email, phone, form, social): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
